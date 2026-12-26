@@ -1,0 +1,1 @@
+{ "name": "pompeii-scene", "private": true, "type": "module", "scripts": { "periksa": "node periksa.mjs", "suara": "node buat-suara.mjs", "uji": "VW=540 node render.mjs uji 30,70,240,335,655,795,845,1105,1142,1345,1740,1985,2110,2290", "render": "node render.mjs frames 0-2339" }, "devDependencies": { "esbuild": "^0.25.0" }, "dependencies": { "playwright-core": "^1.50.0" } }

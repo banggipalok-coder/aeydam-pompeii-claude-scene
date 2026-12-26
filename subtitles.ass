@@ -1,0 +1,218 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Aeydam,Anton,64,&H00FFFFFF,&H0000FFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,2,2,60,60,400,1
+Style: Watermark,Anton,30,&H8CFFFFFF,&H8CFFFFFF,&HC8000000,&HFF000000,0,0,0,0,100,100,1,0,1,2,0,9,0,54,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:01:18.00,Watermark,,0,0,0,,@aeydmotion
+
+Dialogue: 0,0:00:00.14,0:00:00.43,Aeydam,,0,0,0,,{\c&H00FFFF&}This{\c&HFFFFFF&} Roman city was
+Dialogue: 0,0:00:00.43,0:00:00.81,Aeydam,,0,0,0,,This {\c&H00FFFF&}Roman{\c&HFFFFFF&} city was
+Dialogue: 0,0:00:00.81,0:00:01.27,Aeydam,,0,0,0,,This Roman {\c&H00FFFF&}city{\c&HFFFFFF&} was
+Dialogue: 0,0:00:01.27,0:00:01.53,Aeydam,,0,0,0,,This Roman city {\c&H00FFFF&}was{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.53,0:00:02.37,Aeydam,,0,0,0,,{\c&H00FFFF&}frozen{\c&HFFFFFF&} in time in
+Dialogue: 0,0:00:02.37,0:00:02.46,Aeydam,,0,0,0,,frozen {\c&H00FFFF&}in{\c&HFFFFFF&} time in
+Dialogue: 0,0:00:02.46,0:00:02.92,Aeydam,,0,0,0,,frozen in {\c&H00FFFF&}time{\c&HFFFFFF&} in
+Dialogue: 0,0:00:02.92,0:00:03.12,Aeydam,,0,0,0,,frozen in time {\c&H00FFFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.12,0:00:03.13,Aeydam,,0,0,0,,{\c&H00FFFF&}a{\c&HFFFFFF&} single day.
+Dialogue: 0,0:00:03.13,0:00:03.96,Aeydam,,0,0,0,,a {\c&H00FFFF&}single{\c&HFFFFFF&} day.
+Dialogue: 0,0:00:03.96,0:00:04.49,Aeydam,,0,0,0,,a single {\c&H00FFFF&}day.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.67,0:00:05.54,Aeydam,,0,0,0,,{\c&H00FFFF&}Pompeii{\c&HFFFFFF&} was a busy
+Dialogue: 0,0:00:05.54,0:00:05.88,Aeydam,,0,0,0,,Pompeii {\c&H00FFFF&}was{\c&HFFFFFF&} a busy
+Dialogue: 0,0:00:05.88,0:00:06.03,Aeydam,,0,0,0,,Pompeii was {\c&H00FFFF&}a{\c&HFFFFFF&} busy
+Dialogue: 0,0:00:06.03,0:00:06.28,Aeydam,,0,0,0,,Pompeii was a {\c&H00FFFF&}busy{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.28,0:00:06.91,Aeydam,,0,0,0,,{\c&H00FFFF&}town{\c&HFFFFFF&} at the foot
+Dialogue: 0,0:00:06.91,0:00:07.05,Aeydam,,0,0,0,,town {\c&H00FFFF&}at{\c&HFFFFFF&} the foot
+Dialogue: 0,0:00:07.05,0:00:07.13,Aeydam,,0,0,0,,town at {\c&H00FFFF&}the{\c&HFFFFFF&} foot
+Dialogue: 0,0:00:07.13,0:00:07.47,Aeydam,,0,0,0,,town at the {\c&H00FFFF&}foot{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.47,0:00:07.54,Aeydam,,0,0,0,,{\c&H00FFFF&}of{\c&HFFFFFF&} Mount Vesuvius,
+Dialogue: 0,0:00:07.54,0:00:08.09,Aeydam,,0,0,0,,of {\c&H00FFFF&}Mount{\c&HFFFFFF&} Vesuvius,
+Dialogue: 0,0:00:08.09,0:00:09.05,Aeydam,,0,0,0,,of Mount {\c&H00FFFF&}Vesuvius,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.11,0:00:09.20,Aeydam,,0,0,0,,{\c&H00FFFF&}in{\c&HFFFFFF&} Italy,
+Dialogue: 0,0:00:09.20,0:00:09.38,Aeydam,,0,0,0,,in {\c&H00FFFF&}Italy,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.38,0:00:09.81,Aeydam,,0,0,0,,{\c&H00FFFF&}full{\c&HFFFFFF&} of shops,
+Dialogue: 0,0:00:09.81,0:00:09.87,Aeydam,,0,0,0,,full {\c&H00FFFF&}of{\c&HFFFFFF&} shops,
+Dialogue: 0,0:00:09.87,0:00:10.14,Aeydam,,0,0,0,,full of {\c&H00FFFF&}shops,{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.14,0:00:10.64,Aeydam,,0,0,0,,{\c&H00FFFF&}baths,{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.64,0:00:11.19,Aeydam,,0,0,0,,{\c&H00FFFF&}temples,{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.19,0:00:11.31,Aeydam,,0,0,0,,{\c&H00FFFF&}and{\c&HFFFFFF&} snack bars
+Dialogue: 0,0:00:11.31,0:00:11.70,Aeydam,,0,0,0,,and {\c&H00FFFF&}snack{\c&HFFFFFF&} bars
+Dialogue: 0,0:00:11.70,0:00:11.93,Aeydam,,0,0,0,,and snack {\c&H00FFFF&}bars{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.93,0:00:12.22,Aeydam,,0,0,0,,{\c&H00FFFF&}selling{\c&HFFFFFF&} hot food.
+Dialogue: 0,0:00:12.22,0:00:12.44,Aeydam,,0,0,0,,selling {\c&H00FFFF&}hot{\c&HFFFFFF&} food.
+Dialogue: 0,0:00:12.44,0:00:13.05,Aeydam,,0,0,0,,selling hot {\c&H00FFFF&}food.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.27,0:00:13.55,Aeydam,,0,0,0,,{\c&H00FFFF&}People{\c&HFFFFFF&} there had no
+Dialogue: 0,0:00:13.55,0:00:13.78,Aeydam,,0,0,0,,People {\c&H00FFFF&}there{\c&HFFFFFF&} had no
+Dialogue: 0,0:00:13.78,0:00:13.96,Aeydam,,0,0,0,,People there {\c&H00FFFF&}had{\c&HFFFFFF&} no
+Dialogue: 0,0:00:13.96,0:00:14.37,Aeydam,,0,0,0,,People there had {\c&H00FFFF&}no{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.37,0:00:14.65,Aeydam,,0,0,0,,{\c&H00FFFF&}idea{\c&HFFFFFF&} the mountain
+Dialogue: 0,0:00:14.65,0:00:14.99,Aeydam,,0,0,0,,idea {\c&H00FFFF&}the{\c&HFFFFFF&} mountain
+Dialogue: 0,0:00:14.99,0:00:15.30,Aeydam,,0,0,0,,idea the {\c&H00FFFF&}mountain{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.30,0:00:15.57,Aeydam,,0,0,0,,{\c&H00FFFF&}above{\c&HFFFFFF&} them was a
+Dialogue: 0,0:00:15.57,0:00:15.78,Aeydam,,0,0,0,,above {\c&H00FFFF&}them{\c&HFFFFFF&} was a
+Dialogue: 0,0:00:15.78,0:00:15.99,Aeydam,,0,0,0,,above them {\c&H00FFFF&}was{\c&HFFFFFF&} a
+Dialogue: 0,0:00:15.99,0:00:16.23,Aeydam,,0,0,0,,above them was {\c&H00FFFF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.23,0:00:17.00,Aeydam,,0,0,0,,{\c&H00FFFF&}volcano.{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.00,0:00:17.20,Aeydam,,0,0,0,,{\c&H00FFFF&}There{\c&HFFFFFF&} was not even
+Dialogue: 0,0:00:17.20,0:00:17.43,Aeydam,,0,0,0,,There {\c&H00FFFF&}was{\c&HFFFFFF&} not even
+Dialogue: 0,0:00:17.43,0:00:17.55,Aeydam,,0,0,0,,There was {\c&H00FFFF&}not{\c&HFFFFFF&} even
+Dialogue: 0,0:00:17.55,0:00:17.75,Aeydam,,0,0,0,,There was not {\c&H00FFFF&}even{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.75,0:00:17.77,Aeydam,,0,0,0,,{\c&H00FFFF&}a{\c&HFFFFFF&} Latin word for it.
+Dialogue: 0,0:00:17.77,0:00:18.11,Aeydam,,0,0,0,,a {\c&H00FFFF&}Latin{\c&HFFFFFF&} word for it.
+Dialogue: 0,0:00:18.11,0:00:18.32,Aeydam,,0,0,0,,a Latin {\c&H00FFFF&}word{\c&HFFFFFF&} for it.
+Dialogue: 0,0:00:18.32,0:00:18.55,Aeydam,,0,0,0,,a Latin word {\c&H00FFFF&}for{\c&HFFFFFF&} it.
+Dialogue: 0,0:00:18.55,0:00:18.91,Aeydam,,0,0,0,,a Latin word for {\c&H00FFFF&}it.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.46,0:00:19.57,Aeydam,,0,0,0,,{\c&H00FFFF&}In{\c&HFFFFFF&} the year
+Dialogue: 0,0:00:19.57,0:00:19.61,Aeydam,,0,0,0,,In {\c&H00FFFF&}the{\c&HFFFFFF&} year
+Dialogue: 0,0:00:19.61,0:00:19.86,Aeydam,,0,0,0,,In the {\c&H00FFFF&}year{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.86,0:00:20.82,Aeydam,,0,0,0,,{\c&H00FFFF&}seventy-nine,{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.82,0:00:21.25,Aeydam,,0,0,0,,{\c&H00FFFF&}Vesuvius{\c&HFFFFFF&} exploded.
+Dialogue: 0,0:00:21.25,0:00:22.19,Aeydam,,0,0,0,,Vesuvius {\c&H00FFFF&}exploded.{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.95,0:00:23.02,Aeydam,,0,0,0,,{\c&H00FFFF&}It{\c&HFFFFFF&} was not lava
+Dialogue: 0,0:00:23.02,0:00:23.25,Aeydam,,0,0,0,,It {\c&H00FFFF&}was{\c&HFFFFFF&} not lava
+Dialogue: 0,0:00:23.25,0:00:23.43,Aeydam,,0,0,0,,It was {\c&H00FFFF&}not{\c&HFFFFFF&} lava
+Dialogue: 0,0:00:23.43,0:00:23.80,Aeydam,,0,0,0,,It was not {\c&H00FFFF&}lava{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.80,0:00:23.96,Aeydam,,0,0,0,,{\c&H00FFFF&}that{\c&HFFFFFF&} buried Pompeii.
+Dialogue: 0,0:00:23.96,0:00:24.21,Aeydam,,0,0,0,,that {\c&H00FFFF&}buried{\c&HFFFFFF&} Pompeii.
+Dialogue: 0,0:00:24.21,0:00:24.89,Aeydam,,0,0,0,,that buried {\c&H00FFFF&}Pompeii.{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.02,0:00:25.27,Aeydam,,0,0,0,,{\c&H00FFFF&}For{\c&HFFFFFF&} hours,
+Dialogue: 0,0:00:25.27,0:00:25.77,Aeydam,,0,0,0,,For {\c&H00FFFF&}hours,{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.77,0:00:26.18,Aeydam,,0,0,0,,{\c&H00FFFF&}pumice{\c&HFFFFFF&} stones rained
+Dialogue: 0,0:00:26.18,0:00:26.61,Aeydam,,0,0,0,,pumice {\c&H00FFFF&}stones{\c&HFFFFFF&} rained
+Dialogue: 0,0:00:26.61,0:00:26.95,Aeydam,,0,0,0,,pumice stones {\c&H00FFFF&}rained{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.95,0:00:27.27,Aeydam,,0,0,0,,{\c&H00FFFF&}down{\c&HFFFFFF&} until roofs
+Dialogue: 0,0:00:27.27,0:00:27.66,Aeydam,,0,0,0,,down {\c&H00FFFF&}until{\c&HFFFFFF&} roofs
+Dialogue: 0,0:00:27.66,0:00:27.91,Aeydam,,0,0,0,,down until {\c&H00FFFF&}roofs{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.91,0:00:28.73,Aeydam,,0,0,0,,{\c&H00FFFF&}collapsed{\c&HFFFFFF&} under three
+Dialogue: 0,0:00:28.73,0:00:28.91,Aeydam,,0,0,0,,collapsed {\c&H00FFFF&}under{\c&HFFFFFF&} three
+Dialogue: 0,0:00:28.91,0:00:29.11,Aeydam,,0,0,0,,collapsed under {\c&H00FFFF&}three{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.11,0:00:29.66,Aeydam,,0,0,0,,{\c&H00FFFF&}meters{\c&HFFFFFF&} of rock.
+Dialogue: 0,0:00:29.66,0:00:29.73,Aeydam,,0,0,0,,meters {\c&H00FFFF&}of{\c&HFFFFFF&} rock.
+Dialogue: 0,0:00:29.73,0:00:30.36,Aeydam,,0,0,0,,meters of {\c&H00FFFF&}rock.{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.77,0:00:31.07,Aeydam,,0,0,0,,{\c&H00FFFF&}Most{\c&HFFFFFF&} people escaped,
+Dialogue: 0,0:00:31.07,0:00:31.30,Aeydam,,0,0,0,,Most {\c&H00FFFF&}people{\c&HFFFFFF&} escaped,
+Dialogue: 0,0:00:31.30,0:00:31.89,Aeydam,,0,0,0,,Most people {\c&H00FFFF&}escaped,{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.89,0:00:32.09,Aeydam,,0,0,0,,{\c&H00FFFF&}but{\c&HFFFFFF&} hundreds stayed,
+Dialogue: 0,0:00:32.09,0:00:32.67,Aeydam,,0,0,0,,but {\c&H00FFFF&}hundreds{\c&HFFFFFF&} stayed,
+Dialogue: 0,0:00:32.67,0:00:33.03,Aeydam,,0,0,0,,but hundreds {\c&H00FFFF&}stayed,{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.03,0:00:33.44,Aeydam,,0,0,0,,{\c&H00FFFF&}hiding{\c&HFFFFFF&} in their homes.
+Dialogue: 0,0:00:33.44,0:00:33.49,Aeydam,,0,0,0,,hiding {\c&H00FFFF&}in{\c&HFFFFFF&} their homes.
+Dialogue: 0,0:00:33.49,0:00:33.60,Aeydam,,0,0,0,,hiding in {\c&H00FFFF&}their{\c&HFFFFFF&} homes.
+Dialogue: 0,0:00:33.60,0:00:34.33,Aeydam,,0,0,0,,hiding in their {\c&H00FFFF&}homes.{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.73,0:00:34.80,Aeydam,,0,0,0,,{\c&H00FFFF&}The{\c&HFFFFFF&} next morning,
+Dialogue: 0,0:00:34.80,0:00:35.06,Aeydam,,0,0,0,,The {\c&H00FFFF&}next{\c&HFFFFFF&} morning,
+Dialogue: 0,0:00:35.06,0:00:35.79,Aeydam,,0,0,0,,The next {\c&H00FFFF&}morning,{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.81,0:00:35.95,Aeydam,,0,0,0,,{\c&H00FFFF&}a{\c&HFFFFFF&} cloud of hot
+Dialogue: 0,0:00:35.95,0:00:36.27,Aeydam,,0,0,0,,a {\c&H00FFFF&}cloud{\c&HFFFFFF&} of hot
+Dialogue: 0,0:00:36.27,0:00:36.35,Aeydam,,0,0,0,,a cloud {\c&H00FFFF&}of{\c&HFFFFFF&} hot
+Dialogue: 0,0:00:36.35,0:00:36.63,Aeydam,,0,0,0,,a cloud of {\c&H00FFFF&}hot{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.63,0:00:36.98,Aeydam,,0,0,0,,{\c&H00FFFF&}gas{\c&HFFFFFF&} and ash swept
+Dialogue: 0,0:00:36.98,0:00:37.09,Aeydam,,0,0,0,,gas {\c&H00FFFF&}and{\c&HFFFFFF&} ash swept
+Dialogue: 0,0:00:37.09,0:00:37.34,Aeydam,,0,0,0,,gas and {\c&H00FFFF&}ash{\c&HFFFFFF&} swept
+Dialogue: 0,0:00:37.34,0:00:37.66,Aeydam,,0,0,0,,gas and ash {\c&H00FFFF&}swept{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.66,0:00:37.85,Aeydam,,0,0,0,,{\c&H00FFFF&}through{\c&HFFFFFF&} the streets
+Dialogue: 0,0:00:37.85,0:00:38.08,Aeydam,,0,0,0,,through {\c&H00FFFF&}the{\c&HFFFFFF&} streets
+Dialogue: 0,0:00:38.08,0:00:38.55,Aeydam,,0,0,0,,through the {\c&H00FFFF&}streets{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.55,0:00:38.81,Aeydam,,0,0,0,,{\c&H00FFFF&}and{\c&HFFFFFF&} killed everyone
+Dialogue: 0,0:00:38.81,0:00:39.27,Aeydam,,0,0,0,,and {\c&H00FFFF&}killed{\c&HFFFFFF&} everyone
+Dialogue: 0,0:00:39.27,0:00:39.60,Aeydam,,0,0,0,,and killed {\c&H00FFFF&}everyone{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.60,0:00:39.76,Aeydam,,0,0,0,,{\c&H00FFFF&}who{\c&HFFFFFF&} remained.
+Dialogue: 0,0:00:39.76,0:00:40.40,Aeydam,,0,0,0,,who {\c&H00FFFF&}remained.{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.98,0:00:42.34,Aeydam,,0,0,0,,{\c&H00FFFF&}Then{\c&HFFFFFF&} the city
+Dialogue: 0,0:00:42.34,0:00:42.41,Aeydam,,0,0,0,,Then {\c&H00FFFF&}the{\c&HFFFFFF&} city
+Dialogue: 0,0:00:42.41,0:00:42.73,Aeydam,,0,0,0,,Then the {\c&H00FFFF&}city{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.73,0:00:43.06,Aeydam,,0,0,0,,{\c&H00FFFF&}vanished{\c&HFFFFFF&} under six
+Dialogue: 0,0:00:43.06,0:00:43.31,Aeydam,,0,0,0,,vanished {\c&H00FFFF&}under{\c&HFFFFFF&} six
+Dialogue: 0,0:00:43.31,0:00:43.72,Aeydam,,0,0,0,,vanished under {\c&H00FFFF&}six{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.72,0:00:44.06,Aeydam,,0,0,0,,{\c&H00FFFF&}meters{\c&HFFFFFF&} of ash,
+Dialogue: 0,0:00:44.06,0:00:44.12,Aeydam,,0,0,0,,meters {\c&H00FFFF&}of{\c&HFFFFFF&} ash,
+Dialogue: 0,0:00:44.12,0:00:44.66,Aeydam,,0,0,0,,meters of {\c&H00FFFF&}ash,{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.66,0:00:45.20,Aeydam,,0,0,0,,{\c&H00FFFF&}forgotten{\c&HFFFFFF&} for more
+Dialogue: 0,0:00:45.20,0:00:45.34,Aeydam,,0,0,0,,forgotten {\c&H00FFFF&}for{\c&HFFFFFF&} more
+Dialogue: 0,0:00:45.34,0:00:45.51,Aeydam,,0,0,0,,forgotten for {\c&H00FFFF&}more{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.51,0:00:45.66,Aeydam,,0,0,0,,{\c&H00FFFF&}than{\c&HFFFFFF&} sixteen hundred
+Dialogue: 0,0:00:45.66,0:00:46.17,Aeydam,,0,0,0,,than {\c&H00FFFF&}sixteen{\c&HFFFFFF&} hundred
+Dialogue: 0,0:00:46.17,0:00:46.47,Aeydam,,0,0,0,,than sixteen {\c&H00FFFF&}hundred{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.47,0:00:47.12,Aeydam,,0,0,0,,{\c&H00FFFF&}years.{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.35,0:00:47.51,Aeydam,,0,0,0,,{\c&H00FFFF&}When{\c&HFFFFFF&} archaeologists
+Dialogue: 0,0:00:47.51,0:00:48.62,Aeydam,,0,0,0,,When {\c&H00FFFF&}archaeologists{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.62,0:00:48.80,Aeydam,,0,0,0,,{\c&H00FFFF&}dug{\c&HFFFFFF&} it up,
+Dialogue: 0,0:00:48.80,0:00:48.91,Aeydam,,0,0,0,,dug {\c&H00FFFF&}it{\c&HFFFFFF&} up,
+Dialogue: 0,0:00:48.91,0:00:49.17,Aeydam,,0,0,0,,dug it {\c&H00FFFF&}up,{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.17,0:00:49.31,Aeydam,,0,0,0,,{\c&H00FFFF&}they{\c&HFFFFFF&} found bread
+Dialogue: 0,0:00:49.31,0:00:49.59,Aeydam,,0,0,0,,they {\c&H00FFFF&}found{\c&HFFFFFF&} bread
+Dialogue: 0,0:00:49.59,0:00:49.85,Aeydam,,0,0,0,,they found {\c&H00FFFF&}bread{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.85,0:00:50.16,Aeydam,,0,0,0,,{\c&H00FFFF&}still{\c&HFFFFFF&} in ovens,
+Dialogue: 0,0:00:50.16,0:00:50.22,Aeydam,,0,0,0,,still {\c&H00FFFF&}in{\c&HFFFFFF&} ovens,
+Dialogue: 0,0:00:50.22,0:00:50.62,Aeydam,,0,0,0,,still in {\c&H00FFFF&}ovens,{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.62,0:00:51.02,Aeydam,,0,0,0,,{\c&H00FFFF&}election{\c&HFFFFFF&} slogans and
+Dialogue: 0,0:00:51.02,0:00:51.52,Aeydam,,0,0,0,,election {\c&H00FFFF&}slogans{\c&HFFFFFF&} and
+Dialogue: 0,0:00:51.52,0:00:51.72,Aeydam,,0,0,0,,election slogans {\c&H00FFFF&}and{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.72,0:00:52.19,Aeydam,,0,0,0,,{\c&H00FFFF&}insults{\c&HFFFFFF&} scratched on
+Dialogue: 0,0:00:52.19,0:00:52.84,Aeydam,,0,0,0,,insults {\c&H00FFFF&}scratched{\c&HFFFFFF&} on
+Dialogue: 0,0:00:52.84,0:00:52.91,Aeydam,,0,0,0,,insults scratched {\c&H00FFFF&}on{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.91,0:00:53.22,Aeydam,,0,0,0,,{\c&H00FFFF&}walls,{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.22,0:00:53.40,Aeydam,,0,0,0,,{\c&H00FFFF&}and{\c&HFFFFFF&} hollow shapes in
+Dialogue: 0,0:00:53.40,0:00:53.78,Aeydam,,0,0,0,,and {\c&H00FFFF&}hollow{\c&HFFFFFF&} shapes in
+Dialogue: 0,0:00:53.78,0:00:54.16,Aeydam,,0,0,0,,and hollow {\c&H00FFFF&}shapes{\c&HFFFFFF&} in
+Dialogue: 0,0:00:54.16,0:00:54.30,Aeydam,,0,0,0,,and hollow shapes {\c&H00FFFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.30,0:00:54.41,Aeydam,,0,0,0,,{\c&H00FFFF&}the{\c&HFFFFFF&} ash where bodies
+Dialogue: 0,0:00:54.41,0:00:54.73,Aeydam,,0,0,0,,the {\c&H00FFFF&}ash{\c&HFFFFFF&} where bodies
+Dialogue: 0,0:00:54.73,0:00:54.91,Aeydam,,0,0,0,,the ash {\c&H00FFFF&}where{\c&HFFFFFF&} bodies
+Dialogue: 0,0:00:54.91,0:00:55.22,Aeydam,,0,0,0,,the ash where {\c&H00FFFF&}bodies{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.22,0:00:55.33,Aeydam,,0,0,0,,{\c&H00FFFF&}had{\c&HFFFFFF&} decayed.
+Dialogue: 0,0:00:55.33,0:00:56.06,Aeydam,,0,0,0,,had {\c&H00FFFF&}decayed.{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.88,0:00:57.03,Aeydam,,0,0,0,,{\c&H00FFFF&}They{\c&HFFFFFF&} filled those
+Dialogue: 0,0:00:57.03,0:00:57.45,Aeydam,,0,0,0,,They {\c&H00FFFF&}filled{\c&HFFFFFF&} those
+Dialogue: 0,0:00:57.45,0:00:57.60,Aeydam,,0,0,0,,They filled {\c&H00FFFF&}those{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.60,0:00:57.97,Aeydam,,0,0,0,,{\c&H00FFFF&}hollows{\c&HFFFFFF&} with plaster,
+Dialogue: 0,0:00:57.97,0:00:58.09,Aeydam,,0,0,0,,hollows {\c&H00FFFF&}with{\c&HFFFFFF&} plaster,
+Dialogue: 0,0:00:58.09,0:00:58.72,Aeydam,,0,0,0,,hollows with {\c&H00FFFF&}plaster,{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.72,0:00:58.87,Aeydam,,0,0,0,,{\c&H00FFFF&}and{\c&HFFFFFF&} the victims
+Dialogue: 0,0:00:58.87,0:00:58.99,Aeydam,,0,0,0,,and {\c&H00FFFF&}the{\c&HFFFFFF&} victims
+Dialogue: 0,0:00:58.99,0:00:59.48,Aeydam,,0,0,0,,and the {\c&H00FFFF&}victims{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.48,0:00:59.67,Aeydam,,0,0,0,,{\c&H00FFFF&}appeared{\c&HFFFFFF&} again,
+Dialogue: 0,0:00:59.67,0:01:00.21,Aeydam,,0,0,0,,appeared {\c&H00FFFF&}again,{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.41,0:01:00.91,Aeydam,,0,0,0,,{\c&H00FFFF&}frozen{\c&HFFFFFF&} in their final
+Dialogue: 0,0:01:00.91,0:01:01.03,Aeydam,,0,0,0,,frozen {\c&H00FFFF&}in{\c&HFFFFFF&} their final
+Dialogue: 0,0:01:01.03,0:01:01.15,Aeydam,,0,0,0,,frozen in {\c&H00FFFF&}their{\c&HFFFFFF&} final
+Dialogue: 0,0:01:01.15,0:01:01.53,Aeydam,,0,0,0,,frozen in their {\c&H00FFFF&}final{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.53,0:01:02.40,Aeydam,,0,0,0,,{\c&H00FFFF&}seconds.{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.59,0:01:02.62,Aeydam,,0,0,0,,{\c&H00FFFF&}A{\c&HFFFFFF&} man shielding his
+Dialogue: 0,0:01:02.62,0:01:03.03,Aeydam,,0,0,0,,A {\c&H00FFFF&}man{\c&HFFFFFF&} shielding his
+Dialogue: 0,0:01:03.03,0:01:03.49,Aeydam,,0,0,0,,A man {\c&H00FFFF&}shielding{\c&HFFFFFF&} his
+Dialogue: 0,0:01:03.49,0:01:03.65,Aeydam,,0,0,0,,A man shielding {\c&H00FFFF&}his{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.65,0:01:04.35,Aeydam,,0,0,0,,{\c&H00FFFF&}face.{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.47,0:01:04.58,Aeydam,,0,0,0,,{\c&H00FFFF&}A{\c&HFFFFFF&} dog still straining
+Dialogue: 0,0:01:04.58,0:01:04.88,Aeydam,,0,0,0,,A {\c&H00FFFF&}dog{\c&HFFFFFF&} still straining
+Dialogue: 0,0:01:04.88,0:01:05.00,Aeydam,,0,0,0,,A dog {\c&H00FFFF&}still{\c&HFFFFFF&} straining
+Dialogue: 0,0:01:05.00,0:01:05.66,Aeydam,,0,0,0,,A dog still {\c&H00FFFF&}straining{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.66,0:01:05.72,Aeydam,,0,0,0,,{\c&H00FFFF&}at{\c&HFFFFFF&} its chain.
+Dialogue: 0,0:01:05.72,0:01:05.88,Aeydam,,0,0,0,,at {\c&H00FFFF&}its{\c&HFFFFFF&} chain.
+Dialogue: 0,0:01:05.88,0:01:06.47,Aeydam,,0,0,0,,at its {\c&H00FFFF&}chain.{\c&HFFFFFF&}
+Dialogue: 0,0:01:08.09,0:01:08.52,Aeydam,,0,0,0,,{\c&H00FFFF&}Pompeii{\c&HFFFFFF&} is not just
+Dialogue: 0,0:01:08.52,0:01:08.69,Aeydam,,0,0,0,,Pompeii {\c&H00FFFF&}is{\c&HFFFFFF&} not just
+Dialogue: 0,0:01:08.69,0:01:08.89,Aeydam,,0,0,0,,Pompeii is {\c&H00FFFF&}not{\c&HFFFFFF&} just
+Dialogue: 0,0:01:08.89,0:01:09.14,Aeydam,,0,0,0,,Pompeii is not {\c&H00FFFF&}just{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.14,0:01:09.81,Aeydam,,0,0,0,,{\c&H00FFFF&}ruins.{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.81,0:01:09.98,Aeydam,,0,0,0,,{\c&H00FFFF&}It{\c&HFFFFFF&} is a whole
+Dialogue: 0,0:01:09.98,0:01:10.08,Aeydam,,0,0,0,,It {\c&H00FFFF&}is{\c&HFFFFFF&} a whole
+Dialogue: 0,0:01:10.08,0:01:10.19,Aeydam,,0,0,0,,It is {\c&H00FFFF&}a{\c&HFFFFFF&} whole
+Dialogue: 0,0:01:10.19,0:01:10.62,Aeydam,,0,0,0,,It is a {\c&H00FFFF&}whole{\c&HFFFFFF&}
+Dialogue: 0,0:01:10.62,0:01:11.05,Aeydam,,0,0,0,,{\c&H00FFFF&}Roman{\c&HFFFFFF&} day,
+Dialogue: 0,0:01:11.05,0:01:11.53,Aeydam,,0,0,0,,Roman {\c&H00FFFF&}day,{\c&HFFFFFF&}
+Dialogue: 0,0:01:11.53,0:01:12.05,Aeydam,,0,0,0,,{\c&H00FFFF&}preserved{\c&HFFFFFF&} forever.
+Dialogue: 0,0:01:12.05,0:01:12.76,Aeydam,,0,0,0,,preserved {\c&H00FFFF&}forever.{\c&HFFFFFF&}
+Dialogue: 0,0:01:13.44,0:01:13.78,Aeydam,,0,0,0,,{\c&H00FFFF&}Don't{\c&HFFFFFF&} forget to
+Dialogue: 0,0:01:13.78,0:01:14.00,Aeydam,,0,0,0,,Don't {\c&H00FFFF&}forget{\c&HFFFFFF&} to
+Dialogue: 0,0:01:14.00,0:01:14.27,Aeydam,,0,0,0,,Don't forget {\c&H00FFFF&}to{\c&HFFFFFF&}
+Dialogue: 0,0:01:14.27,0:01:14.53,Aeydam,,0,0,0,,{\c&H00FFFF&}follow{\c&HFFFFFF&} @aeydmotion.
+Dialogue: 0,0:01:14.53,0:01:16.20,Aeydam,,0,0,0,,follow {\c&H00FFFF&}@aeydmotion.{\c&HFFFFFF&}
